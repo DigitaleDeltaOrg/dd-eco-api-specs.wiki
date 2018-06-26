@@ -1,5 +1,3 @@
-# Ecological Measurements
-<a name="EcologicalMeasurements"></a>
 Ecological measurements are divers, and mostly not a goal, but a means. A means to produce a spreadsheet, display a map,
 analyse what happens to a species in time, analyse the quality of a body of water, required reporting to the government, etc.
 
