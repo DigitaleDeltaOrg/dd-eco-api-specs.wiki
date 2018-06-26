@@ -1,7 +1,9 @@
 # About Digital Delta Eco API
 
-The Digital Delta Eco API is a specialization of the original Digital Delta API. The Eco API is focused on measurements in the Ecology realm, where time series are less common. The measurements mostly are non- or semi- observation-based and therefore not on a fixed time scale. This makes time series for these types of measurements, are less relevant.
+The Digital Delta Eco API is a specialization of the original Digital Delta API. The Eco API is focused on measurements in the Ecology realm (taxa, chemicals, physical objects), where measurements are mostly observation-based, instead of being measured by automated systems. 
 
-Another reason for a specialization is that the data is less uniform. The paths for querying data is in the Eco API more fluid than the original data allowed: de Eco spec is more query-based. 
+Due to this, the measurements are not on a fixed time schedule. Therefore, the time series are less usable for the Eco API.
+
+Another reason for a specialization is that the data is less uniform: one sample can contain multiple organisms or chemicals. Furthermore, additional meta-data might be specified with measurements.   
 
 A list of implementations of the API is available [here](https://github.com/DigitaleDeltaOrg/dd-eco-api-specs/wiki/implementations).
