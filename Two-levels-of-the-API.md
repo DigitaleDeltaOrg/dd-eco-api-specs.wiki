@@ -1,5 +1,3 @@
-# Two levels of the API
-<a name="TwoLevels"></a>
 The API is split into two levels:
 
 ## Measurements Level
