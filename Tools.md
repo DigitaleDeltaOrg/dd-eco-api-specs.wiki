@@ -1,5 +1,3 @@
-# Tools
-<a name="Tools"></a>
 RAML is not an easy specification to read, let alone write. However, there are several tools that help. The RAML site itself keeps a list of [available tools](https://raml.org/projects). Be careful though, as not all of these tools support RAML 1.0.
 The suggested tools are all free or open source. For some tools a paid version with more functionality is also available.
 
