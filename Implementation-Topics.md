@@ -1,4 +1,3 @@
-# Implementation topics
 <a name="Implementation"></a>
 ## Filter Syntax
 <a name="FilterSyntax"></a>
