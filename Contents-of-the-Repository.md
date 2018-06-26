@@ -1,5 +1,3 @@
-# Contents of the Repository
-<a name="Contents"></a>
 The structure of this repository is as follows:
 
 | Directory | Purpose |
