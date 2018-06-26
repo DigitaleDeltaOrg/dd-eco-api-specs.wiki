@@ -1,4 +1,3 @@
-# Introduction
 This document is a proposal for an extension to the Digital Delta API, specifically for parameter-based queries for mainly [ecological measurements](#EcologicalMeasurements), as opposed to the time-series focused approach that the original DD API used.
 
 To make filtering easy, the [Filter Syntax](#FilterSyntax) is developed.
