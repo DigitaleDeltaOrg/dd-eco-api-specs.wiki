@@ -1,0 +1,1 @@
+The Measurement level API is required and is filterable and pageable. An optional geojson specifier is recommended. The expandable specifier is optional. The RAML definition is [here](https://github.com/DigitaleDeltaOrg/dd-eco-api-specs/DigitalDeltaEcoMeasurements.raml).
