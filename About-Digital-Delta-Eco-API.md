@@ -5,3 +5,5 @@ Due to this, the measurements are not on a fixed time schedule. Therefore, the t
 Another reason for a specialization is that the data is less uniform: one sample can contain multiple organisms or chemicals. Furthermore, additional meta-data might be specified with measurements.   
 
 A list of implementations of the API is available [here](https://github.com/DigitaleDeltaOrg/dd-eco-api-specs/wiki/implementations).
+
+The current specification version is 0.9 with status 'Proposal'.
