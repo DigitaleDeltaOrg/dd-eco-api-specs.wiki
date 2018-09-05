@@ -13,7 +13,7 @@ Every end-point in the [Discovery level](https://github.com/DigitaleDeltaOrg/dd-
 Providers (providers of data via this API) can use the definition to implement their own connector for this specification to allow their customers to be consumers of their data.
 Consumers (requesters of data via this API) can use the definition to connect to providers.
 The samples given are based on the AquaDesk implementation of this specification.
-The [tools](#Tools) section provides information concerning suggested tools for easier using of and building solutions for this specification.
+The [tools](https://github.com/DigitaleDeltaOrg/dd-eco-api-specs/wiki/Tools) section provides information concerning suggested tools for easier using of and building solutions for this specification.
 
-To help testing, the [Contents](#Contents) section also provides sample [PostMan](https://www/getpostman.com) Collection 2.1 scripts for sample queries.
+To help testing, the [Contents](https://github.com/DigitaleDeltaOrg/dd-eco-api-specs/wiki/Contents-of-the-Repository) section also provides sample [PostMan](https://www/getpostman.com) Collection 2.1 scripts for sample queries.
 To help reading the specification, the [Contents](https://github.com/DigitaleDeltaOrg/dd-eco-api-specs/wiki/Contents-of-the-Repository) section also provides an HTML directory, which contains pre-rendered HTML versions of this specification.
