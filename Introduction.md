@@ -3,7 +3,7 @@ This document is a proposal for an extension to the Digital Delta API, specifica
 To make filtering easy, the [Filter Syntax](#FilterSyntax) is developed.
 A sample implementation in C# for the Filter Syntax, including NUnit tests, is provided in this repository. See [Contents](#Contents).
 
-The document describes the required parts ([Measurements level](https://github.com/DigitalDeltaOrg/dd-eco-api-specs/wiki/Measurement-Level)) and optional (discovery) parts ([Discovery level](https://github.com/DigitalDeltaOrg/dd-eco-api-specs/wiki/DiscoveryLevel)).
+The document describes the required parts ([Measurement level](https://github.com/DigitalDeltaOrg/dd-eco-api-specs/wiki/Measurement-Level)) and optional (discovery) parts ([Discovery level](https://github.com/DigitalDeltaOrg/dd-eco-api-specs/wiki/DiscoveryLevel)).
 
 Minimal only contains the definitions needed to retrieve measurements. The user will need to know the exact codes or names of the items to query.
 
