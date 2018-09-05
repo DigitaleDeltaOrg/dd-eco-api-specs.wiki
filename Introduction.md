@@ -1,4 +1,4 @@
-This document is a proposal for an extension to the Digital Delta API, specifically for parameter-based queries for mainly [ecological measurements](https://github.com/DigitalDeltaOrg/dd-eco-api-specs/wiki/EcologicalMeasurements), as opposed to the time-series focused approach that the original DD API used.
+This document is a proposal for an extension to the Digital Delta API, specifically for parameter-based queries for mainly [ecological measurements](https://github.com/DigitaleDeltaOrg/dd-eco-api-specs/wiki/Ecological-Measurements), as opposed to the time-series focused approach that the original DD API used.
 
 To make filtering easy, the [Filter Syntax](#FilterSyntax) is developed.
 A sample implementation in C# for the Filter Syntax, including NUnit tests, is provided in this repository. See [Contents](https://github.com/DigitaleDeltaOrg/dd-eco-api-specs/wiki/Contents-of-the-Repository).
