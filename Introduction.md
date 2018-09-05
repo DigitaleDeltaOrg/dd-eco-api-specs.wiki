@@ -7,8 +7,8 @@ The document describes the required parts ([Measurement level](https://github.co
 
 Minimal only contains the definitions needed to retrieve measurements. The user will need to know the exact codes or names of the items to query.
 
-Extended provides definitions to discover information, such as finding the codes for parameters, find the measurement objects belonging to a monitoring network, etc. It is build on top of the [Measurements level](https://github.com/DigitalDeltaOrg/dd-eco-api-specs/wiki/MeasurementsLevel) specification.
-Every end-point in the [Discovery level](https://github.com/DigitalDeltaOrg/dd-eco-api-specs/wiki/DiscoveryLevel)) specification is optional.
+Extended provides definitions to discover information, such as finding the codes for parameters, find the measurement objects belonging to a monitoring network, etc. It is build on top of the [Measurements level](https://github.com/DigitaleDeltaOrg/dd-eco-api-specs/wiki/Measurement-level) specification.
+Every end-point in the [Discovery level](https://github.com/DigitaleDeltaOrg/dd-eco-api-specs/wiki/Discovery-level)) specification is optional.
 
 Providers (providers of data via this API) can use the definition to implement their own connector for this specification to allow their customers to be consumers of their data.
 Consumers (requesters of data via this API) can use the definition to connect to providers.
