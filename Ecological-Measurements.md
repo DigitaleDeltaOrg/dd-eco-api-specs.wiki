@@ -15,4 +15,4 @@ To be able to provide relevant information, the following is stored with a measu
 To allow those questions to be answered, the information required to answer those questions, need to be stored. That makes ecological measurements more complex, since that meta-information varies.
 
 Furthermore, many ecological measurements require manual labour (getting the sample, preparing the sample, observing the sample) and are not measured in a fixed interval.
-Time series are therefore a much less useful format for this type of measurements.  
+Time series are therefore a less useful format for this type of measurements.  
