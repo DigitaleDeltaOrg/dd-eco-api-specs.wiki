@@ -1,4 +1,4 @@
-This wiki introduces the Digital Delta Eco specification. It is a specialisation of the regular Digital Delta API specification, but focused on [ecological data](https://github.com/DigitaleDeltaOrg/dd-eco-api-specs/wiki/Ecological-Measurements) (taxa, chemicals, physical objects) and on observations instead of automated measurements. 
+This wiki introduces the Digital Delta Eco specification. It is a specialisation of the regular Digital Delta API specification, focused on [ecological data](https://github.com/DigitaleDeltaOrg/dd-eco-api-specs/wiki/Ecological-Measurements) (biological taxa, chemicals, physical objects) and on observations instead of automated measurements. 
 
 [Introduction](https://github.com/DigitaleDeltaOrg/dd-eco-api-specs/wiki/Introduction)
 
