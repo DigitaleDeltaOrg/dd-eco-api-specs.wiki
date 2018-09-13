@@ -14,3 +14,6 @@
 | 0.9.2 | 20180717 | [Geri Wolters](mailto:geri.wolters@ecosys.nl) ([EcoSys](https://www.ecosys.nl)) | Added taxonrank to biotaxon parameters. |
 | 0.9.2 | 20180717 | [Geri Wolters](mailto:geri.wolters@ecosys.nl) ([EcoSys](https://www.ecosys.nl)) | Moved totalObjectCount to the Links resource object in accordance with DD-API 2.0. |
 | 0.9.2 | 20180717 | [Geri Wolters](mailto:geri.wolters@ecosys.nl) ([EcoSys](https://www.ecosys.nl)) | Links block renamed to Paging in accordance with DD-API 2.0. |
+| 0.9.5 | 20180813 | [Geri Wolters](mailto:geri.wolters@ecosys.nl) ([EcoSys](https://www.ecosys.nl)) | Documentation and examples. |
+| 0.9.5 | 20180813 | [Geri Wolters](mailto:geri.wolters@ecosys.nl) ([EcoSys](https://www.ecosys.nl)) | SourceSystem added. WKT changed to GeoJSON. |
+| 0.9.5 | 20180813 | [Geri Wolters](mailto:geri.wolters@ecosys.nl) ([EcoSys](https://www.ecosys.nl)) | Optional segment areidspresent added. |
