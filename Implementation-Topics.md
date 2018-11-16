@@ -18,11 +18,8 @@ Filtering can be performed by constructing a search filter using the following s
 | like | String contains the value. | string |
 | startswith | String starts with the value. | string |
 | endswith | String ends with the value. | string |
-| inbbox | Item is within the bounding box, defined by 4 numbers | bbox |
-| inpolygon | Item is within the polygon, defined by list of numbers, where each x and y are a numbers in the array | bbox |
-| notinbbox | Item is NOT within the bounding box, defined by 4 numbers | polygon |
-| notinpolygon | Item is NOT within the polygon, defined by list of numbers, where each x and y are a numbers in the array | polygon |
-| wkt | Item is within the Well-known-text definition | Wkt |
+| wkt | Item is within the Well-known-text=specified object | Wkt |
+| geojson | Item is within the GeoJSON-specified object | GeoJSON |
 | all | all items in the list must be present in the queried item | string, number |
 
 | Formatting |
