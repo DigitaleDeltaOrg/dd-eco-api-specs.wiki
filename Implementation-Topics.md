@@ -95,9 +95,9 @@ If page&gt; is not specified, page&gt; is assumed to be 1.
 
 ### Paging process
 <a name="PagingLogicPagingProcess"></a>
-* If &lt;filter&gt; is set,  &lt;filter&gt; is applied to the data set.
-* ((&lt;page&gt; - 1) * &lt;pagesize&gt;) records are skipped.
-* A maximum of &lt;pagesize&gt; records are returned from the resulting data set.
+- If &lt;filter&gt; is set,  &lt;filter&gt; is applied to the data set.
+- ((&lt;page&gt; - 1) * &lt;pagesize&gt;) records are skipped.
+- A maximum of &lt;pagesize&gt; records are returned from the resulting data set.
 
 To find out what filters are recognised by the service, the /filters segment can be used on the endpoints. The filters segment does not recognise any additional parameters.
 
