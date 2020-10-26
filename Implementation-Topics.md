@@ -14,7 +14,7 @@ Filtering can be performed by constructing a search filter using the following s
 | ge | greater than or equal to | date, number |
 | gt | greater than | date, number |
 | in | item is one of the values in the list | string, number |
-| not | item is NOT one of the values in the list | string, number |
+| notin | item is NOT one of the values in the list | string, number |
 | like | String contains the value. | string |
 | startswith | String starts with the value. | string |
 | endswith | String ends with the value. | string |
